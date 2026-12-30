@@ -1,0 +1,13 @@
+venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+*.zip
+PSM_ExtractedEvidence/
+PSM_Output/
+output/
+adb.exe
+AdbWinApi.dll
+AdbWinUsbApi.dll
